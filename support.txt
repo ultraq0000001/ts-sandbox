@@ -1,0 +1,12 @@
+
+COMMANDS:
+
+'compile ts script in js just in runtime'
+npx tsx src/index.ts
+
+'compile whole project according to rules of tsconfig.json'
+npx tsc
+
+run script in terminal:
+- compile project
+- run 'node dist/index.js'
